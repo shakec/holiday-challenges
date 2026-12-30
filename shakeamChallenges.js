@@ -14,7 +14,12 @@ function greeting(name) {
 console.log(greeting('Jiren'))
 
 // 2. Temperature: Convert Celsius to Fahrenheit. Formula: (C * 9/5) + 32.
-function toFahrenheit(celsius) { }
+function toFahrenheit(celsius) { 
+  let c = celsius
+  return (c * 9/5) + 32
+}
+console.log(toFahrenheit(6.67)) // should return 44.06
+console.log(toFahrenheit(32)) // should return 89.6
 
 // 3. Even or Odd: Return "even" or "odd" for a whole number.
 function evenOrOdd(number) { }
